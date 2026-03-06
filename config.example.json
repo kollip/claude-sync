@@ -1,0 +1,12 @@
+{
+  "repos": [
+    {
+      "path": "C:/Users/you/projects/my-repo",
+      "branch": "main",
+      "remote": "origin",
+      "quiet_minutes": 5
+    }
+  ],
+  "poll_interval_seconds": 30,
+  "remote_pull_interval_minutes": 5
+}
